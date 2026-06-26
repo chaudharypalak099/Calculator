@@ -1,2 +1,17 @@
 # Calculator
-A simple calculator built using HTML, CSS and JavaScript.
+
+This is my CODSOFT Web Development Internship Level 1 - Task 3.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Clear Button
+
+Created by Palak Chaudhary
